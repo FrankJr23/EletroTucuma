@@ -15,3 +15,7 @@ habilidades essenciais para o mercado de trabalho em desenvolvimento web.
 
 
 Para Executar ou visualizar o projeto é necessário obter as dependencias no Node.js
+
+
+Frank Jone de Souza Osorio Junior
+2P Analise e Desenvolvimento de Sistemas - Noturno
